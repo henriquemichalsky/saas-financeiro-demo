@@ -1,4 +1,4 @@
-# Saas Financeiro — demonstração
+# Zent — demonstração
 
 Versão só para visualizar as telas. **Dados fictícios**, sem servidor nem banco; nada é salvo.
 Abrir: https://henriquemichalsky.github.io/saas-financeiro-demo/
